@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "country": "HK",
-  "generated_at": "2026-11-05T21:14:00+00:00",
-  "source_commit": "772093b2e8ca9abedb4f0af0fb79cf49bde34dc0",
+  "generated_at": "2026-12-19T13:03:39+00:00",
+  "source_commit": "f9bc8862c296bab7326fadb93dc5be4f11408e7c",
   "parsers": [
     {
       "id": "hk.hkelectric.electricity",
