@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "country": "IT",
-  "generated_at": "2026-12-19T13:03:39+00:00",
-  "source_commit": "f9bc8862c296bab7326fadb93dc5be4f11408e7c",
+  "generated_at": "2026-12-19T13:04:11+00:00",
+  "source_commit": "6adb95f21dd88cff9b6f2c7bb6bc7f7f9bb4febc",
   "parsers": [
     {
       "id": "it.a2aenergia.energy",
@@ -195,6 +195,29 @@
       "min_billy_version": "0.11.3",
       "path": "parsers/it/paypal/netflix.yaml",
       "sha256": "8b4ee87877b81093ff7175fcb8963041f56ec967776790e6ae30f2fc67d36422",
+      "size": 1919,
+      "feedback": {
+        "working": 0,
+        "partial": 0,
+        "failed": 0,
+        "contributors": 0
+      },
+      "submitted_by": "chicco27"
+    },
+    {
+      "id": "it.paypal.spotify",
+      "version": 1,
+      "name": "PayPal - Spotify (abbonamento)",
+      "country": "IT",
+      "language": "it",
+      "provider": "PayPal",
+      "bill_type": "subscription",
+      "quality": "experimental",
+      "status": "experimental",
+      "parser_schema": 1,
+      "min_billy_version": "0.11.3",
+      "path": "parsers/it/paypal/spotify.yaml",
+      "sha256": "d27cc1a82d956ee5dc8c42e512a70a084c49aa9e55e5697cae5f9ee0aa918660",
       "size": 1919,
       "feedback": {
         "working": 0,
