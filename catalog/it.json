@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "country": "IT",
-  "generated_at": "2026-12-19T21:57:16+00:00",
-  "source_commit": "ed1a6f399939a86c7c6d11ca9a4ee80cb1277471",
+  "generated_at": "2026-12-19T21:57:47+00:00",
+  "source_commit": "ad1018711c3151951756ea2136a8e631b22ede2f",
   "parsers": [
     {
       "id": "it.a2aenergia.energy",
@@ -41,6 +41,29 @@
       "path": "parsers/it/alperia/electricity.yaml",
       "sha256": "ea1b97ee32056fccb6c8bf25f8facbe798e2d7f7b8a41c7bfb599117243458a2",
       "size": 2844,
+      "feedback": {
+        "working": 0,
+        "partial": 0,
+        "failed": 0,
+        "contributors": 0
+      },
+      "submitted_by": "chicco27"
+    },
+    {
+      "id": "it.alperia.gas",
+      "version": 1,
+      "name": "Alperia - Gas naturale",
+      "country": "IT",
+      "language": "it",
+      "provider": "Alperia",
+      "bill_type": "gas",
+      "quality": "experimental",
+      "status": "experimental",
+      "parser_schema": 1,
+      "min_billy_version": "0.6.0",
+      "path": "parsers/it/alperia/gas.yaml",
+      "sha256": "c2f4c5cadb3db0aa0cbe3d2a61d771afc89216a17f69c26fdafec14844147fa7",
+      "size": 2834,
       "feedback": {
         "working": 0,
         "partial": 0,

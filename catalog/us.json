@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "country": "US",
-  "generated_at": "2026-12-19T21:57:16+00:00",
-  "source_commit": "ed1a6f399939a86c7c6d11ca9a4ee80cb1277471",
+  "generated_at": "2026-12-19T21:57:47+00:00",
+  "source_commit": "ad1018711c3151951756ea2136a8e631b22ede2f",
   "parsers": [
     {
       "id": "us.blackhillsenergy.energy",
