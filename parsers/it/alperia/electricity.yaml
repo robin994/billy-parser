@@ -1,0 +1,122 @@
+schema: 1
+id: it.alperia.electricity
+version: 1
+metadata:
+  name: Alperia - Energia elettrica
+  country: IT
+  language: it
+  provider: Alperia
+  bill_type: electricity
+  homepage: https://www.alperia.eu/
+  status: experimental
+  quality: experimental
+  min_billy_version: 0.6.0
+  submitted_by: chicco27
+prefilter:
+  email:
+    subject_regex:
+    - (?i)\bnuova\s+fattura\s+disponibile\s+nr\b
+detection:
+  threshold: 70
+  rules:
+  - source: email.subject
+    regex: (?i)\bnuova\s+fattura\s+disponibile\s+nr\b
+    weight: 35
+  - source: email.body
+    regex: (?i)\bServizio\s+Energia\s+elettrica\b
+    weight: 35
+  - source: email.body
+    regex: (?i)\bAlperia\b
+    weight: 15
+  - source: attachment.mime_type
+    equals: application/pdf
+    weight: 5
+  - source: attachment.filename
+    regex: (?i)_DETAIL\.pdf$
+    weight: 10
+documents:
+  email:
+    enabled: true
+  attachments:
+  - id: invoice
+    mime_types:
+    - application/pdf
+    filename_regex: (?i).*\.pdf$
+    extractor: pdf_text
+    required: false
+fields:
+  provider:
+    value: Alperia
+  bill_type:
+    value: electricity
+  currency:
+    value: EUR
+  invoice_number:
+    required: true
+    candidates:
+    - source: invoice
+      regex: (?i)Bolletta\s+n\.?\s*(?P<value>[A-Z]{2,4}\d{6,})
+    - source: email
+      regex: (?i)\bFattura\s+(?P<value>[A-Z]{2,4}\d{6,})
+    transform:
+      type: text
+  issue_date:
+    candidates:
+    - source: invoice
+      regex: (?i)Bolletta\s+n\.?\s*[A-Z0-9]+\s+del\s+(?P<value>\d{2}/\d{2}/\d{4})
+    transform:
+      type: date
+      locale: it_IT
+  amount:
+    required: true
+    candidates:
+    - source: invoice
+      regex: (?i)Totale\s+da\s+pagare\s+(?P<value>\d{1,3}(?:\.\d{3})*,\d{2})\s*€
+    transform:
+      type: decimal
+      locale: it_IT
+  due_date:
+    candidates:
+    - source: invoice
+      regex: (?i)Termine\s+di\s+pagamento:?\s*(?P<value>\d{2}/\d{2}/\d{4})
+    - source: email
+      regex: (?i)\bScadenza\s+(?P<value>\d{2}/\d{2}/\d{4})
+    transform:
+      type: date
+      locale: it_IT
+  period:
+    outputs:
+    - period_start
+    - period_end
+    candidates:
+    - source: invoice
+      regex: (?i)Periodo\s+di\s+competenza\s+della\s+bolletta\s+(?P<start>\d{2}/\d{2}/\d{4})\s*-\s*(?P<end>\d{2}/\d{2}/\d{4})
+    transform:
+      type: date_range
+      locale: it_IT
+      start_group: start
+      end_group: end
+  consumption:
+    candidates:
+    - source: invoice
+      regex: (?i)Consumo\s+totale\s+fatturato\s+del\s+periodo\s+(?P<value>\d{1,3}(?:\.\d{3})*(?:,\d+)?)\s*kWh
+    transform:
+      type: decimal
+      locale: it_IT
+  consumption_unit:
+    value: kWh
+  offer:
+    candidates:
+    - source: invoice
+      regex: (?i)La\s+Sua\s+offerta:\s*(?P<value>[^\n]+)
+    transform:
+      type: text
+verification:
+- field: invoice_number
+  sources:
+  - email
+  - invoice
+- field: due_date
+  sources:
+  - email
+  - invoice
