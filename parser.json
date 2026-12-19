@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T13:04:11+00:00",
-  "source_commit": "6adb95f21dd88cff9b6f2c7bb6bc7f7f9bb4febc",
+  "generated_at": "2026-12-19T21:57:16+00:00",
+  "source_commit": "ed1a6f399939a86c7c6d11ca9a4ee80cb1277471",
   "parsers": [
     {
       "id": "be.maman.ten_anker",
@@ -93,6 +93,29 @@
         "failed": 0,
         "contributors": 0
       }
+    },
+    {
+      "id": "it.alperia.electricity",
+      "version": 1,
+      "name": "Alperia - Energia elettrica",
+      "country": "IT",
+      "language": "it",
+      "provider": "Alperia",
+      "bill_type": "electricity",
+      "quality": "experimental",
+      "status": "experimental",
+      "parser_schema": 1,
+      "min_billy_version": "0.6.0",
+      "path": "parsers/it/alperia/electricity.yaml",
+      "sha256": "ea1b97ee32056fccb6c8bf25f8facbe798e2d7f7b8a41c7bfb599117243458a2",
+      "size": 2844,
+      "feedback": {
+        "working": 0,
+        "partial": 0,
+        "failed": 0,
+        "contributors": 0
+      },
+      "submitted_by": "chicco27"
     },
     {
       "id": "it.anthropic.subscription",
