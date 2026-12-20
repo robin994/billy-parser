@@ -1,6 +1,6 @@
 schema: 1
 id: it.alperia.gas
-version: 2
+version: 3
 metadata:
   name: Alperia - Gas naturale
   country: IT
@@ -117,6 +117,8 @@ fields:
     candidates:
     - source: invoice
       regex: (?i)Denominazione\s+commerciale\s+dell.offerta:\s*(?P<value>[^\n]+)
+    - source: invoice
+      regex: (?i)La\s+Sua\s+offerta:?[ \t]*\n(?P<value>[^\n]+(?:\n(?!Bolletta\b|Data\s+di\s+scadenza\b|Modalit)[^\n]+)?)
     transform:
       type: text
 verification:
