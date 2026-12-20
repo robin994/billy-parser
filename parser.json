@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T13:17:53+00:00",
-  "source_commit": "1478fb7a998b8a1aa009d6c9cc23dd77f9614d24",
+  "generated_at": "2026-12-20T13:18:27+00:00",
+  "source_commit": "378cb8f709a302cfa08ff001198cbf1e1145ca18",
   "parsers": [
     {
       "id": "be.maman.ten_anker",
@@ -119,7 +119,7 @@
     },
     {
       "id": "it.alperia.gas",
-      "version": 2,
+      "version": 3,
       "name": "Alperia - Gas naturale",
       "country": "IT",
       "language": "it",
@@ -130,8 +130,8 @@
       "parser_schema": 1,
       "min_billy_version": "0.6.0",
       "path": "parsers/it/alperia/gas.yaml",
-      "sha256": "b12d1b119037ab82e096c4447254eccd0c00fd21178d2e72736fc6e4418cd7ee",
-      "size": 3295,
+      "sha256": "c8fd5fb43571016a5036853b5ed2cc76e87ee99fddb6148fee8198363ced076d",
+      "size": 3438,
       "feedback": {
         "working": 0,
         "partial": 0,
