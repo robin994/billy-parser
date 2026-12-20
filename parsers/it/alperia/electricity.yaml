@@ -1,6 +1,6 @@
 schema: 1
 id: it.alperia.electricity
-version: 2
+version: 3
 metadata:
   name: Alperia - Energia elettrica
   country: IT
@@ -116,7 +116,11 @@ fields:
   offer:
     candidates:
     - source: invoice
-      regex: (?i)La\s+Sua\s+offerta:\s*(?P<value>[^\n]+)
+      regex: (?i)Denominazione\s+commerciale\s+dell.offerta:\s*(?P<value>[^\n]+)
+    - source: invoice
+      regex: (?i)La\s+Sua\s+offerta:?[ \t]*\n(?P<value>[^\n]+(?:\n(?!Bolletta\b|Data\s+di\s+scadenza\b|Modalit)[^\n]+)?)
+    - source: invoice
+      regex: (?i)La\s+Sua\s+offerta:[ \t]*(?P<value>[^\n]+)
     transform:
       type: text
 verification:
