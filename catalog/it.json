@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "country": "IT",
-  "generated_at": "2026-12-20T11:25:33+00:00",
-  "source_commit": "66df3a483004d342d8c0d9b8a1690cf2d23d587e",
+  "generated_at": "2026-12-20T11:28:57+00:00",
+  "source_commit": "4bb7faf520c6c86c6866cc8f264752df28965cc8",
   "parsers": [
     {
       "id": "it.a2aenergia.energy",
@@ -28,7 +28,7 @@
     },
     {
       "id": "it.alperia.electricity",
-      "version": 1,
+      "version": 2,
       "name": "Alperia - Energia elettrica",
       "country": "IT",
       "language": "it",
@@ -39,8 +39,8 @@
       "parser_schema": 1,
       "min_billy_version": "0.6.0",
       "path": "parsers/it/alperia/electricity.yaml",
-      "sha256": "ea1b97ee32056fccb6c8bf25f8facbe798e2d7f7b8a41c7bfb599117243458a2",
-      "size": 2844,
+      "sha256": "7628e2b9d7b18f19de1dd34e6f6dd0b206addf41b324e41e64e004a7434ff72e",
+      "size": 3305,
       "feedback": {
         "working": 0,
         "partial": 0,
