@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "country": "IT",
-  "generated_at": "2026-12-20T13:17:26+00:00",
-  "source_commit": "de4dece81955d628fb51ab544eff1ddd452bfe47",
+  "generated_at": "2026-12-20T13:17:53+00:00",
+  "source_commit": "1478fb7a998b8a1aa009d6c9cc23dd77f9614d24",
   "parsers": [
     {
       "id": "it.a2aenergia.energy",
