@@ -1,6 +1,6 @@
 schema: 1
 id: it.alperia.gas
-version: 1
+version: 2
 metadata:
   name: Alperia - Gas naturale
   country: IT
@@ -71,7 +71,9 @@ fields:
     required: true
     candidates:
     - source: invoice
-      regex: (?i)Totale\s+da\s+pagare\s+(?P<value>\d{1,3}(?:\.\d{3})*,\d{2})\s*€
+      regex: (?i)Totale\s+da\s+pagare\s*:?\s*(?:€|euro)?\s*(?P<value>\d{1,3}(?:\.\d{3})*,\d{2})
+    - source: invoice
+      regex: (?i)Totale\s+bolletta\s+(?:€|euro)?\s*(?P<value>\d{1,3}(?:\.\d{3})*,\d{2})
     transform:
       type: decimal
       locale: it_IT
@@ -79,6 +81,8 @@ fields:
     candidates:
     - source: invoice
       regex: (?i)Termine\s+di\s+pagamento:?\s*(?P<value>\d{2}/\d{2}/\d{4})
+    - source: invoice
+      regex: (?i)\bentro\s+il\s+(?P<value>\d{2}/\d{2}/\d{4})
     - source: email
       regex: (?i)\bScadenza\s+(?P<value>\d{2}/\d{2}/\d{4})
     transform:
@@ -91,6 +95,8 @@ fields:
     candidates:
     - source: invoice
       regex: (?i)Periodo\s+di\s+competenza\s+della\s+bolletta\s+(?P<start>\d{2}/\d{2}/\d{4})\s*-\s*(?P<end>\d{2}/\d{2}/\d{4})
+    - source: invoice
+      regex: (?i)periodo\s+di\s+riferimento:\s*dal\s+(?P<start>\d{1,2}\s+[a-z]+\s+\d{4})\s+al\s+(?P<end>\d{1,2}\s+[a-z]+\s+\d{4})
     transform:
       type: date_range
       locale: it_IT
@@ -100,6 +106,8 @@ fields:
     candidates:
     - source: invoice
       regex: (?i)Consumo\s+totale\s+fatturato\s+del\s+periodo\s+(?P<value>\d{1,3}(?:\.\d{3})*(?:,\d+)?)\s*Smc
+    - source: invoice
+      regex: (?i)\bConsumo\s+(?P<value>\d{1,3}(?:\.\d{3})*(?:,\d+)?)\s*smc\b
     transform:
       type: decimal
       locale: it_IT
