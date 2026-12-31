@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "country": "IT",
-  "generated_at": "2026-12-31T13:16:28+00:00",
-  "source_commit": "3bacc6eefaaec04e08bd084e2393c4f33dc94bae",
+  "generated_at": "2026-12-31T13:21:24+00:00",
+  "source_commit": "e4e7e6bbb0d843551c195968e910e051b5dadeb5",
   "parsers": [
     {
       "id": "it.a2aenergia.energy",
@@ -226,6 +226,29 @@
         "failed": 0,
         "contributors": 0
       }
+    },
+    {
+      "id": "it.paypal.coopvoce",
+      "version": 1,
+      "name": "PayPal - Coop Voce (ricarica)",
+      "country": "IT",
+      "language": "it",
+      "provider": "PayPal",
+      "bill_type": "phone",
+      "quality": "experimental",
+      "status": "experimental",
+      "parser_schema": 1,
+      "min_billy_version": "0.11.3",
+      "path": "parsers/it/paypal/coopvoce.yaml",
+      "sha256": "24d4dcfd91f466705762fb1e04ec5548c7ffb927b08f2e1be96e5895195d490f",
+      "size": 2687,
+      "feedback": {
+        "working": 0,
+        "partial": 0,
+        "failed": 0,
+        "contributors": 0
+      },
+      "submitted_by": "chicco27"
     },
     {
       "id": "it.paypal.netflix",
