@@ -1,0 +1,10 @@
+{
+  "community_verified": false,
+  "parser_id": "it.alperia.gas",
+  "schema_version": 1,
+  "updated_at": "2026-12-31T13:16:18+00:00",
+  "version": 3,
+  "votes": {
+    "79aaae572b2bf242a96083185ff85e0cbecf8cbe1dc5b4cf10c55c76d551fb83": "working"
+  }
+}
