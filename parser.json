@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T13:18:27+00:00",
-  "source_commit": "378cb8f709a302cfa08ff001198cbf1e1145ca18",
+  "generated_at": "2026-12-31T13:15:57+00:00",
+  "source_commit": "b655d3ada75d679296af3aea8c6822291fedc707",
   "parsers": [
     {
       "id": "be.maman.ten_anker",
@@ -110,10 +110,10 @@
       "sha256": "c1d9bdf155f42c8f002fa64c45c6a08dddee9691d2d7183088379366336dfbe1",
       "size": 3554,
       "feedback": {
-        "working": 0,
+        "working": 1,
         "partial": 0,
         "failed": 0,
-        "contributors": 0
+        "contributors": 1
       },
       "submitted_by": "chicco27"
     },
