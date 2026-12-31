@@ -1,6 +1,6 @@
 schema: 1
 id: it.aruba.domain
-version: 2
+version: 3
 metadata:
   name: Aruba - Fattura ordini (dominio, PEC, servizi)
   country: IT
@@ -90,6 +90,18 @@ fields:
     transform:
       type: decimal
       locale: it_IT
+  period:
+    outputs:
+    - period_start
+    - period_end
+    candidates:
+    - source: invoice
+      regex: (?is)\bda\s+(?P<start>\d{2}/\d{2}/\d{4})\s+a\s+(?P<end>\d{2}/\d{2}/\d{4})
+    transform:
+      type: date_range
+      locale: it_IT
+      start_group: start
+      end_group: end
   offer:
     candidates:
     - source: invoice
