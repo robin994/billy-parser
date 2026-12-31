@@ -1,0 +1,10 @@
+{
+  "community_verified": false,
+  "parser_id": "it.alperia.electricity",
+  "schema_version": 1,
+  "updated_at": "2026-12-31T13:15:48+00:00",
+  "version": 3,
+  "votes": {
+    "3791f1a9aecea96619fbc9b20e0296eac87279c41d549518a042d88f7c6fff2b": "working"
+  }
+}
