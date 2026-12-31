@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T13:38:22+00:00",
-  "source_commit": "446281ceb9e9673eb3c02a3cbdad1436fd23f279",
+  "generated_at": "2026-12-31T17:11:42+00:00",
+  "source_commit": "bdee3ad14166a9161de83099d05e8bf73b1a1482",
   "parsers": [
     {
       "id": "be.maman.ten_anker",
@@ -164,7 +164,7 @@
     },
     {
       "id": "it.aruba.domain",
-      "version": 1,
+      "version": 2,
       "name": "Aruba - Fattura ordini (dominio, PEC, servizi)",
       "country": "IT",
       "language": "it",
@@ -175,8 +175,8 @@
       "parser_schema": 1,
       "min_billy_version": "0.6.0",
       "path": "parsers/it/aruba/domain.yaml",
-      "sha256": "1b5881cff5972df59ec395017bf8cd4b7671d656f2b83efea67313478fb21287",
-      "size": 2823,
+      "sha256": "5960b2ff37e4c9222c93ebfc3da667bc9a4b94e297a44336d6593586b8aa6bd3",
+      "size": 2692,
       "feedback": {
         "working": 0,
         "partial": 0,
