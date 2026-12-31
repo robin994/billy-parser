@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "country": "IT",
-  "generated_at": "2026-12-31T13:15:57+00:00",
-  "source_commit": "b655d3ada75d679296af3aea8c6822291fedc707",
+  "generated_at": "2026-12-31T13:16:28+00:00",
+  "source_commit": "3bacc6eefaaec04e08bd084e2393c4f33dc94bae",
   "parsers": [
     {
       "id": "it.a2aenergia.energy",
@@ -65,10 +65,10 @@
       "sha256": "c8fd5fb43571016a5036853b5ed2cc76e87ee99fddb6148fee8198363ced076d",
       "size": 3438,
       "feedback": {
-        "working": 0,
+        "working": 1,
         "partial": 0,
         "failed": 0,
-        "contributors": 0
+        "contributors": 1
       },
       "submitted_by": "chicco27"
     },

@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "country": "BE",
-  "generated_at": "2026-12-31T13:15:57+00:00",
-  "source_commit": "b655d3ada75d679296af3aea8c6822291fedc707",
+  "generated_at": "2026-12-31T13:16:28+00:00",
+  "source_commit": "3bacc6eefaaec04e08bd084e2393c4f33dc94bae",
   "parsers": [
     {
       "id": "be.maman.ten_anker",
