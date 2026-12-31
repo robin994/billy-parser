@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T13:22:05+00:00",
-  "source_commit": "2ccbf7e567e1cb0bd7979f57b5c9117f9875d543",
+  "generated_at": "2026-12-31T13:38:22+00:00",
+  "source_commit": "446281ceb9e9673eb3c02a3cbdad1436fd23f279",
   "parsers": [
     {
       "id": "be.maman.ten_anker",
@@ -161,6 +161,29 @@
         "failed": 0,
         "contributors": 1
       }
+    },
+    {
+      "id": "it.aruba.domain",
+      "version": 1,
+      "name": "Aruba - Fattura ordini (dominio, PEC, servizi)",
+      "country": "IT",
+      "language": "it",
+      "provider": "Aruba",
+      "bill_type": "subscription",
+      "quality": "experimental",
+      "status": "experimental",
+      "parser_schema": 1,
+      "min_billy_version": "0.6.0",
+      "path": "parsers/it/aruba/domain.yaml",
+      "sha256": "1b5881cff5972df59ec395017bf8cd4b7671d656f2b83efea67313478fb21287",
+      "size": 2823,
+      "feedback": {
+        "working": 0,
+        "partial": 0,
+        "failed": 0,
+        "contributors": 0
+      },
+      "submitted_by": "chicco27"
     },
     {
       "id": "it.ausino.water",
