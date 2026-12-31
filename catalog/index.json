@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T13:21:24+00:00",
-  "source_commit": "e4e7e6bbb0d843551c195968e910e051b5dadeb5",
+  "generated_at": "2026-12-31T13:22:05+00:00",
+  "source_commit": "2ccbf7e567e1cb0bd7979f57b5c9117f9875d543",
   "countries": {
     "BE": {
       "path": "catalog/be.json",
@@ -13,7 +13,7 @@
     },
     "IT": {
       "path": "catalog/it.json",
-      "parsers": 16
+      "parsers": 17
     },
     "US": {
       "path": "catalog/us.json",
