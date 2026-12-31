@@ -1,0 +1,10 @@
+{
+  "community_verified": false,
+  "parser_id": "it.aruba.domain",
+  "schema_version": 1,
+  "updated_at": "2026-12-31T17:20:30+00:00",
+  "version": 2,
+  "votes": {
+    "b44191f7f36b49ac152e9318719068a8059e43e143d3db981ba661d9f112605c": "failed"
+  }
+}
